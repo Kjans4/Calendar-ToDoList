@@ -1,20 +1,16 @@
-# Calendar To-Do List
+# Calendar To-Do + Notepad
 
-A simple **calendar-based To-Do List** web app that lets users:
+A simple **calendar-based To-Do List** web app with an integrated **date-specific Notepad**.  
+
+Users can:
 
 - 📅 View a calendar and select any date  
 - 📝 Add tasks for today, future, or past dates  
 - ✅ Mark tasks as completed  
 - 🔵 Highlight dates with tasks  
 - 🕒 See history of tasks for previous dates  
-- 💾 All tasks are saved locally in the browser  
-
----
-
-## Demo
-
-![Demo Screenshot](screenshot.png)  
-*(Optional: add a screenshot of your app here)*
+- 📝 Write notes for each date in a Notepad  
+- 💾 All tasks and notes are saved locally in the browser  
 
 ---
 
@@ -25,6 +21,7 @@ A simple **calendar-based To-Do List** web app that lets users:
 - **Active** and **Completed / History** task lists  
 - Highlight **today** and **selected date**  
 - **Dots** on dates with tasks  
+- **Date-specific Notepad** → save and clear notes per day  
 - Navigate **between months**  
 - **LocalStorage** for data persistence  
 - Modern, clean UI  

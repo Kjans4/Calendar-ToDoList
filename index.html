@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Page title shown in the browser tab -->
+  <title>Calendar To-Do + Notepad</title>
+
+  <!-- Link to external CSS for styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main container for the entire app -->
+  <div class="container">
+
+    <!-- ===================== -->
+    <!-- APP HEADER -->
+    <!-- ===================== -->
+    <h1>Calendar To-Do + Notepad</h1>
+
+    <!-- ===================== -->
+    <!-- CALENDAR SECTION -->
+    <!-- ===================== -->
+    <div class="calendar">
+
+      <!-- Calendar navigation (previous/next month) -->
+      <div class="calendar-header">
+        <button id="prevMonth">‹</button>
+        <span id="monthYear"></span>
+        <button id="nextMonth">›</button>
+      </div>
+
+      <!-- Calendar grid where dates will be dynamically rendered -->
+      <div class="calendar-grid" id="calendarGrid"></div>
+    </div>
+
+    <!-- ===================== -->
+    <!-- SELECTED DATE & TASK INPUT -->
+    <!-- ===================== -->
+    <div class="date-display">
+      Selected Date: <span id="selectedDate"></span> <!-- Updated by JS -->
+    </div>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter a task">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <!-- ===================== -->
+    <!-- TASK LISTS -->
+    <!-- ===================== -->
+    <h2>Active Tasks</h2>
+    <ul id="taskList"></ul>
+
+    <h2>Completed / History</h2>
+    <ul id="completedList"></ul>
+
+    <!-- ===================== -->
+    <!-- NOTEPAD SECTION -->
+    <!-- ===================== -->
+    <div class="notepad">
+      <h2>Notepad</h2>
+
+      <!-- Textarea for writing notes -->
+      <textarea id="noteArea" placeholder="Write your notes here..."></textarea>
+
+      <!-- Buttons to save or clear notes -->
+      <div class="note-buttons">
+        <button id="saveNote">Save</button>
+        <button id="clearNote">Clear</button>
+      </div>
+    </div>
+
+  </div> <!-- End of main container -->
+
+  <!-- Link to external JavaScript file that controls calendar, tasks, and notepad -->
+  <script src="script.js"></script>
+</body>
+</html>

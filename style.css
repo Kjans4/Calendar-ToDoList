@@ -1,0 +1,254 @@
+/* ===================== */
+/* GLOBAL STYLES */
+/* ===================== */
+
+/* Apply font, background, and center container */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  display: flex; /* Center the container horizontally */
+  justify-content: center;
+  padding: 50px 0; /* Space from top and bottom */
+}
+
+/* ===================== */
+/* MAIN CONTAINER */
+/* ===================== */
+
+.container {
+  background: white; /* White card-like background */
+  padding: 30px; /* Inner spacing */
+  width: 450px; /* Fixed width */
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+/* ===================== */
+/* HEADINGS */
+/* ===================== */
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* ===================== */
+/* CALENDAR SECTION */
+/* ===================== */
+
+.calendar {
+  margin-bottom: 20px; /* Space below calendar */
+}
+
+/* Calendar navigation header (month + prev/next buttons) */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+/* Buttons for previous/next month */
+.calendar-header button {
+  padding: 5px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hover effect for navigation buttons */
+.calendar-header button:hover {
+  background: #0056b3;
+}
+
+/* Month and year display text */
+#monthYear {
+  font-weight: bold;
+}
+
+/* Grid layout for the calendar days */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 days in a week */
+  gap: 5px;
+}
+
+/* Individual calendar day styling */
+.calendar-day {
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative; /* Needed for the dot indicator */
+}
+
+/* Hover effect for calendar days */
+.calendar-day:hover {
+  background: #e6f0ff;
+}
+
+/* Highlight the selected day */
+.calendar-day.selected {
+  background: #cce0ff;
+}
+
+/* Highlight today's date with border */
+.calendar-day.today {
+  border: 2px solid #007bff;
+}
+
+/* Dot indicator for tasks on a day */
+.calendar-day .dot {
+  width: 6px;
+  height: 6px;
+  background: #007bff;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ===================== */
+/* SELECTED DATE DISPLAY */
+/* ===================== */
+
+.date-display {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* ===================== */
+/* TASK INPUT SECTION */
+/* ===================== */
+
+.task-input {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* Text input for tasks */
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Add task button */
+.task-input button {
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover effect for add button */
+.task-input button:hover {
+  background: #0056b3;
+}
+
+/* ===================== */
+/* TASK LISTS */
+/* ===================== */
+
+/* Remove default list styling */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Individual task items */
+li {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: #e9f1ff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+/* Completed task styling */
+li.completed {
+  background: #d1ffd6;
+  text-decoration: line-through;
+  color: #555;
+}
+
+/* Hover effect for tasks */
+li:hover {
+  background: #cce0ff;
+}
+
+/* ===================== */
+/* DELETE BUTTON */
+/* ===================== */
+
+.delete-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+/* Hover effect for delete button */
+.delete-btn:hover {
+  background: #c70000;
+}
+
+/* ===================== */
+/* NOTEPAD SECTION STYLES */
+/* ===================== */
+
+/* Container for the notepad */
+.notepad {
+  margin-top: 20px; /* Space above notepad to separate from tasks */
+}
+
+/* Textarea for writing notes */
+.notepad textarea {
+  width: 100%;            /* Full width of container */
+  height: 150px;          /* Fixed height for notes */
+  padding: 10px;          /* Inner spacing */
+  border-radius: 8px;     /* Rounded corners */
+  border: 1px solid #ccc; /* Light gray border */
+  font-size: 14px;        /* Readable font size */
+  resize: vertical;       /* Allow user to resize vertically only */
+  margin-bottom: 10px;    /* Space below textarea before buttons */
+}
+
+/* Container for Save and Clear buttons */
+.note-buttons {
+  display: flex;             /* Arrange buttons in a row */
+  justify-content: flex-end; /* Align buttons to the right */
+  gap: 10px;                 /* Space between buttons */
+}
+
+/* Style for Save and Clear buttons */
+.note-buttons button {
+  padding: 8px 12px;        /* Button padding */
+  border-radius: 8px;       /* Rounded corners */
+  border: none;             /* Remove default border */
+  background: #007bff;      /* Blue background */
+  color: white;             /* White text */
+  cursor: pointer;          /* Pointer on hover */
+  transition: background 0.3s; /* Smooth hover transition */
+}
+
+/* Hover effect for buttons */
+.note-buttons button:hover {
+  background: #0056b3;      /* Darker blue on hover */
+}
